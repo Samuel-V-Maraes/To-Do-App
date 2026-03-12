@@ -1,0 +1,122 @@
+/* RESET BÁSICO */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO */
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+
+}
+
+/* CONTAINER */
+
+.container {
+
+    width: 90%;
+    max-width: 500px;
+
+    background: #1e293b;
+    padding: 30px;
+
+    border-radius: 10px;
+
+}
+
+/* TÍTULO */
+
+h1 {
+
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+/* FORMULÁRIO */
+
+form {
+
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+input {
+
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+
+}
+
+button {
+
+    padding: 10px 15px;
+    border: none;
+    background: #38bdf8;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+
+/* LISTA */
+
+ul {
+
+    list-style: none;
+
+}
+
+/* ITEM */
+
+li {
+
+    background: #334155;
+    padding: 10px;
+
+    margin-bottom: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 5px;
+
+}
+
+/* BOTÃO REMOVER */
+
+.delete-btn {
+
+    background: red;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    cursor: pointer;
+
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 500px) {
+
+    form {
+        flex-direction: column;
+    }
+
+}
